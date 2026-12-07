@@ -76,7 +76,7 @@ const PROJECTS = [
   type: "Commercial",
   client: "Instant Wavez Productions",
   link: "https://www.instantwaves.de/2026/11/23/wenn-das-auto-zum-therapeuten-muss/",
-  image: "images/Kia_EV2.png",
+  image: "images/project_pics/carly-cover.png",
   recent: true,
 },
 {
