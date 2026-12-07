@@ -68,6 +68,18 @@ const PROJECTS = [
 
  // === RECENT PROJECTS ===
 {
+  id: "carly",
+  title: "Carly",
+  year: 2026,
+  role: "location",
+  roleLabel: "Location & Production Manager",
+  type: "Commercial",
+  client: "Instant Wavez Productions",
+  link: "https://www.instantwaves.de/2026/11/23/wenn-das-auto-zum-therapeuten-muss/",
+  image: "images/Kia_EV2.png",
+  recent: true,
+},
+{
   id: "kia-ev2",
   title: "Kia EV2",
   year: 2026,
